@@ -7,9 +7,9 @@ Obviusly it needs java for its execution.
 
 ### Windows:
 Just click twice over the program.
-ENG ---- English version
-DEU ---- German version
-ESP ---- Spanish version
+- ENG ---- English version
+- DEU ---- German version
+- ESP ---- Spanish version
 
 ### Linux: 
 Open a terminal over in the directory you're in (/AgeCalculator/dist)
